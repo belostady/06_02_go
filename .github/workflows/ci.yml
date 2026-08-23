@@ -33,7 +33,7 @@ jobs:
           kill $!
 
       - name: Upload binary
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: binary
           path: ./dummy-server.bin
